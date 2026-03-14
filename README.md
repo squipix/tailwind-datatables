@@ -1,6 +1,13 @@
 # Squipix Laravel Tailwind DataTables Package
 
-[![Türkçe](https://img.shields.io/badge/Dil-Türkçe-red.svg)](docs/tr/giris.md)
+[![GitHub Workflow Status][badge_build]][link-github-status]
+[![Coverage Status][badge_coverage]][link-github-status]
+[![SensioLabs Insight][badge_insight]][link-insight]
+[![GitHub Issues][badge_issues]][link-github-issues]
+
+[![Packagist][badge_package]][link-packagist]
+[![Packagist Release][badge_release]][link-packagist]
+[![Packagist Downloads][badge_downloads]][link-packagist]
 
 ## Quick Start Guides
 
@@ -95,3 +102,38 @@ Bug reports, feature requests, and code contributions are welcome. Please refer 
 ## License
 
 The Squipix Laravel Tailwind DataTables package is released under the MIT License.
+
+
+
+## Credits
+
+Inspired by [Stripe's idempotency implementation](https://stripe.com/docs/api/idempotent_requests).
+
+- [SQUIPIX][link-author]
+- [gorlabs][link-gorlabs]
+- [All Contributors][link-contributors]
+
+## Support
+
+For issues, questions, or contributions, please visit the [GitHub repository](https://github.com/squipix/tailwind-datatables).
+
+
+[badge_license]:   https://img.shields.io/github/license/squipix/tailwind-datatables.svg?style=flat-square
+[badge_laravel]:   https://img.shields.io/badge/Laravel-10.x,%2011.x,%2012.x-orange.svg?style=flat-square
+[badge_build]:     https://img.shields.io/github/actions/workflow/status/squipix/tailwind-datatables/run-tests.yml?style=flat-square
+[badge_coverage]:  https://img.shields.io/github/actions/workflow/status/squipix/tailwind-datatables/run-tests.yml?style=flat-square
+[badge_insight]:   https://img.shields.io/sensiolabs/i/de0353dd-df17-4656-b9c0-1eea95aa30a2.svg?style=flat-square
+[badge_issues]:    https://img.shields.io/github/issues/squipix/tailwind-datatables.svg?style=flat-square
+[badge_package]:   https://img.shields.io/badge/package-squipix/tailwind-datatables-blue.svg?style=flat-square
+[badge_release]:   https://img.shields.io/github/v/release/squipix/tailwind-datatables.svg?style=flat-square
+[badge_downloads]: https://img.shields.io/packagist/dt/squipix/tailwind-datatables.svg?style=flat-square
+
+[link-gorlabs]: https://github.com/gorlabs
+[link-author]:        https://github.com/squipix
+[link-github-repo]:   https://github.com/squipix/tailwind-datatables
+[link-github-status]: https://github.com/squipix/tailwind-datatables/actions
+[link-github-issues]: https://github.com/squipix/tailwind-datatables/issues
+[link-contributors]:  https://github.com/squipix/tailwind-datatables/graphs/contributors
+[link-packagist]:     https://packagist.org/packages/squipix/tailwind-datatables
+[link-scrutinizer]:   https://scrutinizer-ci.com/g/squipix/tailwind-datatables/?branch=master
+[link-insight]:       https://insight.sensiolabs.com/projects/de0353dd-df17-4656-b9c0-1eea95aa30a2
