@@ -1,0 +1,51 @@
+/* DataTables Responsive stillerini burada ve en başta import edin */
+/* DataTables Tailwind stillerini burada ve en başta import edin */
+@import "datatables.net-responsive-dt/css/responsive.dataTables.css";
+@import '/vendor/squipix/tailwind-datatables/resources/css/datatables-tailwind.css';
+@import 'tailwindcss';
+
+/* DataTables ve diğer özel tema renkleri için CSS değişkenleri */
+:root {
+    /* Tailwind CSS Mavi Paleti */
+    --color-primary-DEFAULT: 59 130 246;     /* blue-500: #3b82f6 */
+    --color-primary-light: 219 234 254;      /* blue-100: #dbeafe */
+    --color-primary-dark-light: 191 219 254; /* blue-200: #bfdbfe */
+
+    --color-secondary-DEFAULT: 59 130 246;   /* blue-500: #3b82f6 */
+    --color-secondary-light: 219 234 254;    /* blue-100: #dbeafe */
+    --color-secondary-dark-light: 191 219 254;/* blue-200: #bfdbfe */
+
+    --color-success-DEFAULT: 59 130 246;     /* blue-500: #3b82f6 */
+    --color-success-light: 219 234 254;      /* blue-100: #dbeafe */
+    --color-success-dark-light: 191 219 254; /* blue-200: #bfdbfe */
+
+    --color-danger-DEFAULT: 59 130 246;      /* blue-500: #3b82f6 */
+    --color-danger-light: 219 234 254;       /* blue-100: #dbeafe */
+    --color-danger-dark-light: 191 219 254;  /* blue-200: #bfdbfe */
+
+    --color-warning-DEFAULT: 59 130 246;     /* blue-500: #3b82f6 */
+    --color-warning-light: 219 234 254;      /* blue-100: #dbeafe */
+    --color-warning-dark-light: 191 219 254; /* blue-200: #bfdbfe */
+
+    --color-info-DEFAULT: 59 130 246;        /* blue-500: #3b82f6 */
+    --color-info-light: 219 234 254;         /* blue-100: #dbeafe */
+    --color-info-dark-light: 191 219 254;    /* blue-200: #bfdbfe */
+
+    --color-dark-DEFAULT: 59 130 246;        /* blue-500: #3b82f6 */
+    --color-dark-light: 219 234 254;         /* blue-100: #dbeafe */
+    --color-dark-dark-light: 191 219 254;    /* blue-200: #bfdbfe */
+
+    /* Bu kısımları orijinal bırakıyorum, ancak istiyorsan Tailwind gri/mavi tonlarına dönüştürebiliriz */
+    --dt-row-selected: 13, 110, 253;         /* Maviye yakın bir ton */
+    --dt-row-selected-text: 255, 255, 255;
+    --dt-row-selected-link: 0, 0, 0;
+    --dt-row-stripe: 0, 0, 0;
+    --dt-row-hover: 0, 0, 0;
+    --dt-column-ordering: 0, 0, 0;
+    --dt-html-background: 255, 255, 255;
+
+    /* DataTables custom colors (dt-primary) - RGB FORMAT SEPARATED BY SPACES*/
+    --color-dt-primary-DEFAULT: 59 130 246; /* blue-500: #3b82f6 */
+    --color-dt-primary-dark: 29 78 216;     /* blue-700: #1d4ed8 */
+    --color-dt-primary-light: 96 165 250;   /* blue-400: #60a5fa */
+}
